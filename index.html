@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SIMON // SAYS — SEQUENCE PROTOCOL</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Share+Tech+Mono&family=Orbitron:wght@400;600;700;900&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons+Round" rel="stylesheet">
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+    <div class="scanline-overlay"></div>
+    <div class="grid-bg"></div>
+
+    <!-- APP BAR -->
+    <div class="app-bar">
+        <span class="material-icons-round app-bar-icon">memory</span>
+        <span class="app-bar-title">SIMON <span class="accent">//</span> SAYS</span>
+        <span class="app-bar-subtitle">
+            <span class="status-dot"></span>
+            SEQUENCE PROTOCOL · MEMORY SYNC
+        </span>
+    </div>
+
+    <div class="main-container">
+
+        <!-- INSTRUCTIONS -->
+        <div class="instructions-card">
+            <span class="material-icons-round">info</span>
+            <span class="instructions-text">
+                <strong>&gt; OBJECTIVE:</strong> Watch the sequence of flashing tiles, then repeat it in the exact order. Each level adds one more step.
+            </span>
+        </div>
+
+        <!-- LEVEL STAT -->
+        <div class="stat-card">
+            <span class="stat-label">&gt; Current Level</span>
+            <span class="stat-value" id="score">0</span>
+        </div>
+
+        <!-- GAME PANEL -->
+        <div class="game-panel">
+            <div class="game-board">
+                <div class="tile verde"   data-color="verde"></div>
+                <div class="tile rojo"    data-color="rojo"></div>
+                <div class="tile azul"    data-color="azul"></div>
+                <div class="tile amarillo" data-color="amarillo"></div>
+            </div>
+        </div>
+
+        <!-- CONTROLS -->
+        <div class="controls">
+            <button class="btn-filled" id="startBtn">
+                <span class="material-icons-round">play_arrow</span>
+                <span>Iniciar Juego</span>
+            </button>
+            <button class="btn-filled btn-danger" id="resetBtn">
+                <span class="material-icons-round">refresh</span>
+                <span>Reiniciar</span>
+            </button>
+        </div>
+
+        <!-- MESSAGE -->
+        <div class="message-area">
+            <div id="message"></div>
+        </div>
+
+    </div>
+
+    <script src="js/logic.js"></script>
+</body>
+</html>
